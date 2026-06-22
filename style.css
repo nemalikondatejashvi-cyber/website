@@ -1,0 +1,84 @@
+#home{
+    width: 90%;
+    max-width: 950px;
+    height: auto;
+  display: block;
+  font-size: 29px;
+  margin: 20px auto;
+  text-align: center;
+}
+#home img{
+    box-shadow: 0px 1px 16px goldenrod;
+    width: 100%;
+     border-radius: 8px;
+    max-width: 1050px;
+    height: 80%;
+    max-height: 1070px;
+}
+#menu{
+    background-color: plum;
+    width: 95%;
+    max-width: 600px;
+    height: 50%;
+    max-height: max-content;
+    font-style: oblique;
+    font-size: 30px;
+}
+  h1{
+    font-size: 50px;
+    display: block;
+    margin: 20px auto;
+    font-style: oblique;
+    text-align: center;
+}
+#reservation{
+    width: 90%;
+    max-width:800px;
+    height: 70%;
+    max-height:700px;
+    font-size: 30px;
+    background-color: rgb(161, 242, 242);
+}
+#reservation button{
+    font-size: 25px;
+    color: darkgreen;
+    display: block;
+    margin: 20px auto;
+    text-align: center;    
+}
+#gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit ,minmax(210px,1fr));
+    gap:15px;
+    height: max-content;
+}
+#gallery img{
+    width: 100%;
+    max-width: 550px;
+    height: 95%;
+    max-height: 550px;
+    box-shadow: 0px 3px 10px black;
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center;
+}
+#contact{
+    margin: 20px auto;
+  text-align: center;
+  display: block;
+    font-size: 29px;
+    background-color: lightgray;
+    font-style: italic;
+}
+@media (max-width: 768px) {
+    h1{
+        font-size: 20px;
+    }
+    p{
+        font-size: 15px;
+    }
+    *{
+        font-size: 20px;
+    }
+   
+}
